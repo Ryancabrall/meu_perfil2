@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil do Aluno</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif; 
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #ddcccc;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .card {
+            border: 1px solid #dab7b7;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            width: 300px;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<h1>Dados do Aluno</h1>
+
+<div class="card" id="perfil"></div>
+<div class="card" id="endereco"></div>
+<div class="card" id="escolaridade"></div>
+
+<script>
+
+// 🔹 Dados simulando o JSON
+const dados = {
+  meu_perfil: {
+    nome: "ryan",
+    idade: 17
+  },
+  meu_endereco: {
+    rua: "PR 090",
+    cidade: "Campo Largo",
+    estado: "Paraná",
+    CEP: "83648000"
+  },
+  escolaridade: {
+    escola: "otalipio Pereira de Andrade",
+    curso: "desenvolvimento de sistema",
+   ano: "2026"
+    
+  }
+};
+
+// 🔹 Inserindo dados na tela
+document.getElementById('perfil').innerHTML =
+    '<h2>Perfil</h2>' +
+    '<div>Nome: ' + dados.meu_perfil.nome + '</div>' +
+    '<div>Idade: ' + dados.meu_perfil.idade + '</div>';
+
+document.getElementById('endereco').innerHTML =
+    '<h2>Endereço</h2>' +
+    '<div>Rua: ' + dados.meu_endereco.rua + '</div>' +
+    '<div>Cidade: ' + dados.meu_endereco.cidade + '</div>' +
+    '<div>Estado: ' + dados.meu_endereco.estado + '</div>' +
+    '<div>CEP: ' + dados.meu_endereco.CEP + '</div>';
+
+    document.getElementById('escolaridade').innerHTML =
+    '<h2>Escolaridade</h2>' +
+    '<div>Escola: ' + dados.meu_endereco.escola + '</div>' +
+    '<div>Curso: ' + dados.meu_endereco.curso + '</div>' +
+    '<div>Ano: ' + dados.meu_endereco.ano + '</div>';  
+    
+</script>
+
+</body>
+</html>

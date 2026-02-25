@@ -1,0 +1,19 @@
+{
+"meu_perfil":{
+"nome": "Ryan",
+"idade": 17,
+}
+{
+    "meu_enderço":{
+        "rua": "pr 090",
+        "cidade": "campo largo",
+        "estado": "paraná"
+        "CEP":"83648000"
+    }
+}
+ "escolaridade":{
+   "escola": "otalipio Pereira de Andrade",
+    "curso": "Ensiono Médio tecnico em desenvolvimento de sistemas",
+    "ano": "2026"
+}
+}
